@@ -11,10 +11,10 @@
 :root {
   --ink: #424951;
   --heading: #3f464d;
-  --muted: #7a838c;
+  --muted: #646d75;
   --paper: #ffffff;
   --line: #edf0f3;
-  --link: #5c98b5;
+  --link: #357590;
   --frame-gap: clamp(66px, 7.2vw, 96px);
 }
 
@@ -44,6 +44,15 @@ a {
 }
 
 a:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Underline links inside text so they are not identified by color alone */
+.content p a,
+.update-item a,
+.all a,
+.plinks a {
   text-decoration: underline;
   text-underline-offset: 3px;
 }
@@ -80,7 +89,7 @@ a:hover {
 
 .nav-links a {
   font-size: 19px;
-  color: #77818a;
+  color: #646d75;
 }
 
 /* Main Layout */
@@ -160,7 +169,7 @@ a:hover {
 
 .side-role {
   font-size: 16px;
-  color: #747d85;
+  color: #646d75;
 }
 
 .side-affil {
@@ -352,7 +361,7 @@ p {
   font-size: 13px;
   line-height: 1.42;
   margin-top: 1px;
-  color: #8a939c;
+  color: #646d75;
 }
 
 #service .service-list {
@@ -380,7 +389,7 @@ p {
 #service .item-meta {
   font-size: 13px;
   line-height: 1.42;
-  color: #8a939c;
+  color: #646d75;
   margin-top: 2px;
 }
 
@@ -389,7 +398,7 @@ p {
   padding-top: 16px;
   border-top: 1px solid var(--line);
   font-size: 12.5px;
-  color: #9fa7af;
+  color: #646d75;
 }
 
 /* Responsive Layout */
@@ -544,7 +553,7 @@ p {
   </div>
 
   <div class="side-name">
-    Yuji Zhang (<span class="name-zh">张雨季</span>)
+    Yuji Zhang (<span class="name-zh" lang="zh">张雨季</span>)
   </div>
 
   <div class="side-role">Assistant Professor</div>
